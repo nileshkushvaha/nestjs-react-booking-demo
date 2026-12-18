@@ -61,22 +61,25 @@ export default function Bookings({ onSignedOut }: { onSignedOut: () => void }) {
       <section className="card">
         <h1>Choose a time</h1>
         <p className="muted">30 minutes, Monday to Friday, India time (IST).</p>
-        <label>
-          Day
-          <select
-            value={day}
-            onChange={(event) => {
-              setDay(event.target.value)
-              setSlots(undefined)
-              setChosen(undefined)
-              setMessage(undefined)
-            }}
-          >
-            {days.map(({ value, label }) => (
-              <option key={value} value={value}>{label}</option>
-            ))}
-          </select>
-        </label>
+        <fieldset className="days">
+          <legend>Day</legend>
+          {days.map(({ value, label }) => (
+            <label key={value}>
+              <input
+                type="radio"
+                name="day"
+                checked={day === value}
+                onChange={() => {
+                  setDay(value)
+                  setSlots(undefined)
+                  setChosen(undefined)
+                  setMessage(undefined)
+                }}
+              />
+              {label}
+            </label>
+          ))}
+        </fieldset>
 
         <div role="status">
           {message && !message.error && <p className="message">{message.text}</p>}
@@ -88,7 +91,7 @@ export default function Bookings({ onSignedOut }: { onSignedOut: () => void }) {
             {slots.map(({ startsAt, status }) => (
               <button
                 key={startsAt}
-                className="slot"
+                className={`slot ${status}`}
                 disabled={status !== 'free' || busy}
                 aria-pressed={chosen === startsAt}
                 onClick={() => setChosen(startsAt)}

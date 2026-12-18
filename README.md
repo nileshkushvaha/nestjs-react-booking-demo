@@ -2,9 +2,17 @@
 
 A small booking app: sign up, pick a 30-minute time, cancel it. It shows how to get the hard part right: **when two people want the same time at the same moment, exactly one gets it.**
 
-**Built with:** NestJS 12, React 19, TypeScript, Prisma 7, SQLite, Vite 8, Vitest
+![NestJS 12](https://img.shields.io/badge/NestJS-12-14271f) ![React 19](https://img.shields.io/badge/React-19-14271f) ![TypeScript](https://img.shields.io/badge/TypeScript-6-14271f) ![Prisma 7](https://img.shields.io/badge/Prisma-7-14271f) ![29 tests](https://img.shields.io/badge/tests-29-14271f) [![MIT licence](https://img.shields.io/badge/licence-MIT-1d5141)](LICENSE)
 
-![Choosing a time on the left, your bookings on the right](docs/screenshot.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/dark.png">
+  <img src="docs/light.png" alt="An open office diary. Left page: two weeks of days and the times of Monday, some crossed out and one highlighted as yours. Right page: your two bookings.">
+</picture>
+
+- **Fair:** a time can have only one booking, even if five people ask at once
+- **Private:** others see that a time is taken, never by whom
+- **Clear:** your own times are highlighted, taken ones are crossed out
+- **Easy to try:** no database to install, and it works on a phone and in dark mode
 
 ## Run it
 
@@ -56,6 +64,8 @@ web/src             The React screens
 npm test
 npm run lint
 ```
+
+The API tests run the real app with a real database file. They cover five people booking one time, other people's bookings, sign-in limits and made-up times.
 
 ## Before you use this in production
 
