@@ -2,7 +2,7 @@
 
 A small booking app: sign up, pick a 30-minute time, cancel it. It shows how to get the hard part right: **when two people want the same time at the same moment, exactly one gets it.**
 
-![NestJS 12](https://img.shields.io/badge/NestJS-12-14271f) ![React 19](https://img.shields.io/badge/React-19-14271f) ![TypeScript](https://img.shields.io/badge/TypeScript-6-14271f) ![Prisma 7](https://img.shields.io/badge/Prisma-7-14271f) [![29 tests](https://img.shields.io/github/actions/workflow/status/nileshkushvaha/nestjs-react-booking-demo/tests.yml?branch=main&label=29%20tests)](https://github.com/nileshkushvaha/nestjs-react-booking-demo/actions/workflows/tests.yml) [![MIT licence](https://img.shields.io/badge/licence-MIT-1d5141)](LICENSE)
+![NestJS 12](https://img.shields.io/badge/NestJS-12-14271f) ![React 19](https://img.shields.io/badge/React-19-14271f) ![TypeScript](https://img.shields.io/badge/TypeScript-6-14271f) ![Prisma 7](https://img.shields.io/badge/Prisma-7-14271f) ![29 tests](https://img.shields.io/badge/tests-29-14271f) [![MIT licence](https://img.shields.io/badge/licence-MIT-1d5141)](LICENSE)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/dark.png">
